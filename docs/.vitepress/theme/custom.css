@@ -1,0 +1,133 @@
+:root {
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #0d9488;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(20, 184, 166, 0.13);
+  --c-on-brand: #ffffff;
+  --vp-button-brand-bg: #0f766e;
+  --vp-button-brand-hover-bg: #0d5f59;
+  --vp-button-brand-active-bg: #0d5f59;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #0f766e 20%, #ea8a2f);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #14b8a6 50%, #f6b25e 50%);
+  --vp-home-hero-image-filter: blur(56px);
+}
+.dark {
+  --vp-c-brand-1: #5eead4;
+  --vp-c-brand-2: #2dd4bf;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(45, 212, 191, 0.16);
+  --c-on-brand: #06231f;
+  --vp-home-hero-name-background: linear-gradient(120deg, #5eead4 20%, #f6b25e);
+}
+
+.vp-doc table {
+  font-size: 14px;
+}
+
+/* Shared look for the interactive practice tools */
+.tool {
+  margin: 24px 0;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 14px 18px 16px;
+  background: var(--vp-c-bg-soft);
+}
+.tool-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.tool-badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background: var(--vp-c-brand-1);
+  color: var(--c-on-brand);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.tool label.f {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.tool .hint {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
+  margin: 0 0 4px;
+}
+.tool input[type='text'],
+.tool input[type='number'],
+.tool select,
+.tool textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.tool textarea {
+  resize: vertical;
+}
+.tool input:focus-visible,
+.tool select:focus-visible,
+.tool textarea:focus-visible,
+.tool button:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 1px;
+}
+.tool input[type='range'] {
+  width: 100%;
+  accent-color: var(--vp-c-brand-1);
+}
+.tool .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  margin-top: 12px;
+}
+.tool .btn {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 6px 14px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font-size: 14px;
+}
+.tool .btn:hover:not(:disabled) {
+  border-color: var(--vp-c-brand-1);
+}
+.tool .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.tool .btn.primary {
+  background: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+  color: var(--c-on-brand);
+  font-weight: 600;
+}
+.tool .muted {
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+
+@media print {
+  .VPNav,
+  .VPLocalNav,
+  .VPSidebar,
+  .VPDocAside,
+  .VPDocFooter,
+  .lf {
+    display: none !important;
+  }
+}

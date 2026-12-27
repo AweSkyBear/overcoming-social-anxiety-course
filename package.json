@@ -1,0 +1,17 @@
+{
+  "name": "overcoming-social-anxiety-course",
+  "private": true,
+  "type": "module",
+  "description": "Open Door: Overcoming Social Anxiety. Free, practical course site (VitePress)",
+  "scripts": {
+    "docs:dev": "vitepress dev docs --port 5174",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "verify:videos": "node scripts/verify-videos.mjs",
+    "verify:lessons": "node scripts/verify-lessons.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13"
+  }
+}
